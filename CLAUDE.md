@@ -69,6 +69,7 @@ npm start       # build + demo site to eyeball the icon
 
 After building:
 - `git status` should show only your new/changed SVGs, `keywords.json` and the changeset. svgo may reformat your SVG; commit that optimized version.
+- **Run `npm run optimize:svg` a second time and confirm `git status` shows no new changes.** CI runs the build and fails with "The project is dirty!" if svgo modifies any tracked file. svgo isn't always idempotent: a freshly converted or hand-edited path can change again on the second pass. Re-run it until it stops changing, then commit.
 - `grep tylIconYourName tyler-icons.d.ts` should find the export.
 - Check the icon at small sizes and in a non-black color to confirm it inherits `currentColor`.
 
