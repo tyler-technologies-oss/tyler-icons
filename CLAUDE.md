@@ -27,7 +27,7 @@ Rules:
 - No `width` / `height` attributes. svgo strips them, but the viewBox must exist.
 - **No hardcoded colors**: no `fill="#17191b"`, no `fill="none"` on the root `<svg>`, no `style`/`class`. Icons are colored by `fill: currentColor` from `<forge-icon>`, and a hardcoded fill blocks theming.
 - Prefer plain filled `<path>` elements. In Figma, use **Outline stroke** + **Flatten** before exporting so strokes become fills.
-- If a stroke or mask can't be avoided, use `stroke="currentColor"` and put `fill="none"` on that path only (see `svg/ai_sparkle_outline.svg`).
+- No strokes or masks: no icon in the library uses them. If an export arrives with them (e.g. a Figma "inside" stroke, which exports as a stroke clipped by a `<mask>`), re-export it with Outline stroke + Flatten. You can also convert it in code with Skia path ops (Python `skia-pathops`: stroke the path, intersect with the mask shape, union the rest). Then pixel-diff the result against the original. `svg/ai_sparkle_outline.svg` was converted this way.
 - `<clipPath>` / `<mask>` with `fill="#fff"` inside `<defs>` is OK. That is mask/clip geometry, not the icon color.
 - No `xlink`, `<use>`, `<image>`, or embedded raster data.
 
