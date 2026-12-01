@@ -1,5 +1,11 @@
 # @tylertech/tyler-icons
 
+## 2.4.0
+
+### Minor Changes
+
+- 2a197b4: feat: add ai_sparkle_filled and ai_sparkle_outline icons
+
 ## 2.3.0
 
 ### Minor Changes
