@@ -35038,5 +35038,13 @@
   {
     "name": "trash_can_recycle",
     "keywords": ["trash can recycle", "dispose", "disposal", "trash can", "recycle", "dispose item", "discard", "waste management", "return to owner", "destroy evidence", "evidence disposal", "property disposition", "item removal"]
+  },
+  {
+    "name": "ai_sparkle_filled",
+    "keywords": ["ai", "artificial intelligence", "sparkle", "sparkles", "magic", "generate", "generative ai", "assistant", "copilot", "smart", "auto", "star", "filled"]
+  },
+  {
+    "name": "ai_sparkle_outline",
+    "keywords": ["ai", "artificial intelligence", "sparkle", "sparkles", "magic", "generate", "generative ai", "assistant", "copilot", "smart", "auto", "star", "outline"]
   }
 ]
